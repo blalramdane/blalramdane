@@ -9,7 +9,7 @@ Backend engineer in Cairo. I build the software small businesses in Egypt run on
 **[NEXORA ERP](https://github.com/blalramdane/nexora-erp-dl)** is the current focus: distribution and accounting for wholesalers, from purchase to settlement. Windows desktop that works offline, hosted when a team needs it. Arabic first, built around how the work actually happens in a warehouse and on a van.
 
 Alongside it:
-- **NEXORA POS**: restaurant and café point of sale, live in 11 venues. Offline with queued sync, idempotency keys, an append-only event log per order.
+- **NEXORA POS**: restaurant and café point of sale, live in 11 venues. Offline with queued sync, idempotency keys, an append-only event log per order. The source of truth is the private `aljazeera-pos` repository; installers are published in [npos-dl](https://github.com/blalramdane/npos-dl).
 - **NEXORA Distribution OS**: [the public reference build](https://github.com/blalramdane/nexora-distribution-os). Laravel 13 API with ledger-based stock and tenant isolation, Next.js PWA with an offline sync queue, feature tests over the money paths.
 - **QR ordering**: per-table QR, the venue owns its menu from inside the POS, the cashier confirms before a kitchen ticket prints.
 
