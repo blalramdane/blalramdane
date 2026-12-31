@@ -2,7 +2,7 @@
 
 Backend engineer in Cairo. I build the software small businesses in Egypt run on every day: point of sale for restaurants and cafés, distribution and accounting for wholesalers, and the ordering layer in between.
 
-**NEXORA** is the company behind it. Portfolio: https://blalramdane.github.io
+**NEXORA** is the company behind it. [Company website](https://nexora-company-portfolio.pages.dev) · [Personal portfolio](https://blalramdane.github.io)
 
 ## What I am building now
 
